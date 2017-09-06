@@ -22,7 +22,7 @@
 在本地库提交一次修改：
   $git add Gittest.txt
   $git status
-  $git commit -m "大概说明有提交内容" 
+  $git commit -m "大概说明提交内容" 
 
 将本地库的内容提交到远程库： 
   $git push origin master
