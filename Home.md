@@ -1,4 +1,3 @@
-Welcome to the SportsLover wiki!
 新建文件夹并创建一个本地git库：
   $mkdir <name> 
   $cd <name>
@@ -28,8 +27,8 @@ Welcome to the SportsLover wiki!
 将本地库的内容提交到远程库： 
   $git push origin master
 
+附加推荐:最好在各自的分支内进行开发，然后再merge到master分支
 
-附加推荐：
 批量提交修改：
    $git add .
 
