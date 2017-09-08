@@ -1,6 +1,6 @@
 新建文件夹并创建一个本地git库：
-  $mkdir <name> 
-  $cd <name>
+  $mkdir name 
+  $cd name
   $git init
 
 配置用户名以及邮箱：  
@@ -34,15 +34,15 @@
 
 查看分支：$git branch
 
-创建分支：$git branch <name>
+创建分支：$git branch name
 
-切换分支：$git checkout <name>
+切换分支：$git checkout name
 
-创建+切换分支：$git checkout -b <name>
+创建+切换分支：$git checkout -b name
 
-合并某分支到当前分支：$git merge <name>
+合并某分支到当前分支：$git merge name
 
-删除分支：$git branch -d <name>
+删除分支：$git branch -d name
 
 创建与远程分支相同的本地分支：
 git checkout -b 0.2 origin/0.2  
