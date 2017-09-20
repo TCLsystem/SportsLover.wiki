@@ -10,4 +10,4 @@
 
 密码：tcl@123
 
-应用名称：SportsLover
+应用名称：SportLover
